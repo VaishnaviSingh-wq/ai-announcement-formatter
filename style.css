@@ -1,0 +1,21 @@
+body {
+    background-color: #f5f7fa;
+}
+
+h1 {
+    text-align: center;
+    color: #1f4e79;
+}
+
+.stButton>button {
+    background-color: #1f77b4;
+    color: white;
+    border-radius: 10px;
+    height: 3em;
+    width: 100%;
+    font-size: 16px;
+}
+
+.stTextArea textarea {
+    border-radius: 10px;
+}
